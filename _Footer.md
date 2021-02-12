@@ -1,0 +1,1 @@
+Copyright 2021 [MuhammadZir](https://hammadzir.github.io/) All Rights Reserved
