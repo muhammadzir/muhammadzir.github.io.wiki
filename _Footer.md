@@ -1,1 +1,1 @@
-Copyright 2021 [MuhammadZir](https://hammadzir.github.io/) All Rights Reserved
+Copyright 2021 [MuhammadZir](https://muhammadzir.github.io/) All Rights Reserved
